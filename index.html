@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art by Aun — Sculpted Relief Artwork · Coming soon</title>
+<meta name="description" content="Layered wooden relief artwork by Aun Shraideh, made in Jordan. The full gallery opens soon at decoveauart.com.">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="canonical" href="https://decoveauart.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://decoveauart.com/">
+<meta property="og:title" content="Art by Aun — Sculpted Relief Artwork">
+<meta property="og:description" content="Made to inspire stillness and beauty. Coming soon to decoveauart.com.">
+<meta property="og:image" content="https://decoveauart.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%238A5A3B'%3E%3Crect x='5' y='5' width='14' height='14'/%3E%3Crect x='5' y='5' width='14' height='14' transform='rotate(45 12 12)'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='2.4' fill='%23F4EFE6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Sans:wght@400;500&family=Reem+Kufi:wght@400;500&display=swap">
+<link rel="preload" as="image" href="assets/mandala-room.jpg">
+<style>
+html{background:#F4EFE6}
+body{margin:0;background:#F4EFE6;color:#1E1A16;font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+.cs{position:relative;overflow-x:clip}
+.star{display:inline-block;flex:none;color:#8A5A3B}
+.skip{position:absolute;left:16px;top:-80px;z-index:9;background:#1E1A16;color:#F4EFE6;padding:12px 16px;text-decoration:none}
+.skip:focus{top:16px}
+.dv-btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:58px;padding:0 30px;border:1px solid transparent;font:500 15px/1 'IBM Plex Sans',sans-serif;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:background-color .5s ease,color .5s ease,border-color .5s ease}
+.dv-btn--primary{background:#1E1A16;color:#F4EFE6}
+.dv-btn--primary:hover{background:#1F4B4A;color:#F4EFE6}
+.dv-btn--secondary{background:transparent;color:#1E1A16;border-color:#1E1A16}
+.dv-btn--secondary:hover{background:#1E1A16;color:#F4EFE6}
+a:focus-visible{outline:2px solid #1F4B4A;outline-offset:3px}
+.foot a:focus-visible{outline-color:#D9B98A}
+
+
+a{color:inherit}a:hover{color:#8A5A3B}
+.cs *{box-sizing:border-box}
+.cs img{display:block;max-width:100%}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:clamp(16px,4vw,56px)}
+.lbl{font:500 12px/1.4 'IBM Plex Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase}
+.wood{position:absolute;inset:0;background:url(assets/wood.jpg) center/cover;mix-blend-mode:soft-light;opacity:.75;pointer-events:none}
+.plate{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.top{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:96px}
+.brand{display:flex;align-items:center;gap:12px;font:500 13px/1 'IBM Plex Sans',sans-serif;letter-spacing:.34em;text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,6vw,104px);align-items:center;padding-block:40px 160px}
+.h1{margin:24px 0 0;font:300 clamp(56px,6.6vw,96px)/1.02 'Cormorant Garamond',Georgia,serif;letter-spacing:-.012em}
+.sub{margin:24px 0 0;font:italic 300 clamp(26px,2.6vw,36px)/1.3 'Cormorant Garamond',Georgia,serif}
+.orn{display:flex;align-items:baseline;gap:16px;margin-top:40px;color:#8A5A3B}
+.orn b{font:400 clamp(48px,4.4vw,64px)/1 'Reem Kufi',sans-serif}
+.body{margin:32px 0 0;font-size:18px;line-height:1.7;max-width:42ch}
+.actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px}
+.stage{position:relative;justify-self:end;width:100%;max-width:600px;container-type:inline-size}
+.frame{position:relative;aspect-ratio:4/5}
+.frame .back{position:absolute;inset:0;background:#D9B98A;transform:translate(16px,16px);box-shadow:0 24px 40px -22px #1e1a168c}
+.frame .img{position:absolute;inset:0;overflow:hidden;box-shadow:0 14px 34px -16px #1e1a1699}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 42.4%}
+.ros{position:absolute;left:-14%;bottom:-8%;width:36%;aspect-ratio:1;z-index:2}
+.close{position:relative;height:720px;overflow:hidden;background:#1E1A16;color:#F4EFE6}
+.close .d2{object-position:50% 35%}
+.close .scrim{position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to top,rgba(30,26,22,.9) 30%,rgba(30,26,22,0))}
+.close .cap{position:absolute;left:0;right:0;bottom:72px}
+.close h2{margin:0;font:300 clamp(44px,6vw,96px)/1.02 'Cormorant Garamond',Georgia,serif;max-width:13ch}
+.ch-sec{padding-block:160px}
+.ch-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:64px}
+.ch-head h2{margin:16px 0 0;font:300 clamp(40px,5vw,60px)/1.1 'Cormorant Garamond',Georgia,serif}
+.sheets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:start}
+.sheet{position:relative;padding:32px 28px 36px;box-shadow:-14px 0 36px -18px #1e1a1673, 0 -14px 40px -18px #1e1a1666}
+.sheet:nth-child(2){margin-top:40px}.sheet:nth-child(3){margin-top:80px}.sheet:nth-child(4){margin-top:120px}
+.sheet .in{position:relative;display:flex;flex-direction:column;gap:20px}
+.sheet .row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding-bottom:16px;border-bottom:1px solid currentColor}
+.sheet .n{font:400 44px/.9 Amiri,serif}
+.sheet .t{font:300 34px/1 'Cormorant Garamond',Georgia,serif}
+.sheet .a{font:400 30px/1 'Reem Kufi',sans-serif}
+.sheet .ph{position:relative;aspect-ratio:4/5;overflow:hidden;box-shadow:0 14px 34px -16px #1e1a1699}
+.sheet .ph img{width:100%;height:100%;object-fit:cover}
+.sheet .nm{font:400 22px/1.2 'Cormorant Garamond',Georgia,serif}
+.t-ochre{background:#C08A3E;color:#1E1A16}.t-sage{background:#9AAE95;color:#1E1A16}.t-teal{background:#1F4B4A;color:#F4EFE6}.t-walnut{background:#8A5A3B;color:#F4EFE6}
+.foot{background:#1E1A16;color:#F4EFE6;padding-block:120px 48px}
+.foot a{text-decoration:none}.foot a:hover{color:#D9B98A}
+.word{margin:0;font:500 clamp(36px,5vw,64px)/1 'IBM Plex Sans',sans-serif;letter-spacing:.34em;text-transform:uppercase}
+.foot .tag{margin:20px 0 0;font:italic 300 clamp(24px,2.4vw,32px)/1.2 'Cormorant Garamond',Georgia,serif}
+.foot-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:40px;margin-top:96px;padding-top:40px;border-top:1px solid #f4efe62e}
+.foot-cols ul{list-style:none;margin:16px 0 0;padding:0}
+.foot-cols li{display:flex;align-items:center;min-height:40px;font-size:16px;overflow-wrap:anywhere}
+.foot .lbl{color:#f4efe69e}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:80px;font-size:14px;color:#f4efe69e}
+/* ===== motion (only once scripts confirm a scrolling page) ===== */
+.ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.ln>span{display:block}
+.js .rv .ln>span{transition:transform 1.5s cubic-bezier(.19,.8,.22,1)}
+.js .rv .ln:nth-child(2)>span{transition-delay:.12s}
+.js.motion .rv:not(.in) .ln>span{transform:translateY(108%)}
+.js .fd{transition:opacity 1.2s ease,transform 1.4s cubic-bezier(.19,.8,.22,1)}
+.js .fd:not(.in){opacity:0;transform:translateY(18px)}
+.js.reduce .fd:not(.in){transform:none}
+.pp,.pi{position:absolute;inset:0}
+.close .d1{display:none}
+.close .d1,.close .d2{position:absolute;inset:0;width:100%!important;height:100%;max-width:none!important;object-fit:cover}
+.close .d1{object-position:50% 42.4%;transform-origin:50% 42.4%}
+.close-pin{position:relative;height:100%;overflow:hidden}
+.motion .hero-sec{height:calc(var(--vh)*2.2)}
+.motion .hero-pin{position:sticky;top:0;height:var(--vh);display:flex;align-items:center}
+.motion .hero{padding-block:0;width:100%}
+.motion .stage{width:min(100%,calc((var(--vh) - 120px)*.8))}
+.motion .hero-copy{transform:translate3d(0,calc(var(--hp,0)*-50px),0)}
+.motion .frame .img{clip-path:circle(calc(21cqw + var(--hp,0)*100cqw) at 50% 42.4%)}
+.motion .frame .back{opacity:clamp(0,calc(var(--hp,0)*3 - 1.6),1)}
+.motion .ros{left:29%;top:25.6%;bottom:auto;width:42%}
+.motion .pp{--k:clamp(0,calc(var(--hp,0)*3 - var(--o,0)*.12),1);transform:translate3d(calc(var(--px,0px)*var(--k)),calc(var(--py,0px)*var(--k)),0) rotate(calc(var(--pr,0deg)*var(--k)));opacity:calc(1 - var(--k))}
+.motion:not(.loaded) .pi{transform:translate3d(var(--fx,0px),var(--fy,0px),0) rotate(var(--fr,0deg)) scale(.92);opacity:0;transition:none}
+.motion.loaded .pi{transition:transform 2s cubic-bezier(.16,.84,.24,1),opacity 1.2s ease;transition-delay:calc(var(--i,0)*95ms)}
+.tilt .frame{transition:transform .9s cubic-bezier(.19,.8,.22,1);transform:perspective(1100px) rotateX(calc(var(--ty,0)*-4deg)) rotateY(calc(var(--tx,0)*5deg))}
+.tilt .frame .back{transform:translate(calc(16px - var(--tx,0)*12px),calc(16px - var(--ty,0)*12px));transition:transform .9s cubic-bezier(.19,.8,.22,1),opacity .6s ease}
+.motion .close{height:calc(var(--vh)*2.6);overflow:visible}
+.motion .close-pin{position:sticky;top:0;height:var(--vh)}
+.motion .close .d1{display:block}
+.motion .close .d1{transform:scale(calc(1 + var(--dp,0)*2.2))}
+.motion .close .d2{opacity:clamp(0,calc(var(--dp,0)*3.2 - 1.7),1);transform:scale(calc(1.25 - var(--dp,0)*.25))}
+.motion .close .scrim{opacity:clamp(0,calc(var(--dp,0)*3 - 1.5),1)}
+.motion .close .cap{opacity:clamp(0,calc(var(--dp,0)*4 - 2.6),1);transform:translate3d(0,calc((1 - var(--dp,0))*48px),0)}
+.sheet.io{transition:transform 1.4s cubic-bezier(.19,.8,.22,1),opacity 1s ease;transition-delay:calc(var(--i,0)*.16s)}
+.motion .sheet.io:not(.in){transform:translate3d(0,160px,0);opacity:0}
+.reduce .sheet.io:not(.in){opacity:0}
+@media (max-width:860px){
+  .motion .hero-sec{height:calc(var(--vh)*1.8)}
+  .motion .hero-pin{align-items:flex-start;padding-top:24px}
+  .motion .hero{gap:24px}
+  .motion .body,.motion .orn,.motion .actions{display:none}
+  .motion .h1{font-size:44px;margin-top:12px}
+  .motion .sub{margin-top:12px;font-size:22px}
+  .motion .stage{width:min(100%,calc((var(--vh) - 400px)*.8))}
+  .motion .close{height:calc(var(--vh)*2)}
+}
+@media (max-width:860px){
+  .top{min-height:72px}
+  .brand{font-size:12px;letter-spacing:.3em}
+  .hero{grid-template-columns:minmax(0,1fr);padding-block:24px 104px;gap:56px}
+  .h1{font-size:48px}
+  .sub{font-size:24px}
+  .orn b{font-size:48px}
+  .body{font-size:16px}
+  .actions .dv-btn{width:100%}
+  .actions{flex-direction:column}
+  .stage{justify-self:center;max-width:100%;margin-right:16px}
+  .ros{left:-4%;bottom:-6%;width:30%}
+  .close{height:560px}
+  .close h2{font-size:40px}
+  .close .cap{bottom:48px}
+  .ch-sec{padding-block:104px}
+  .sheets{grid-template-columns:minmax(0,1fr);gap:0}
+  .sheet{margin-top:-24px!important;margin-left:calc(var(--i) * 8px)}
+  .sheet:first-child{margin-top:0!important}
+  .sheet .ph{max-width:62%;}
+  .foot{padding-block:96px 40px}
+  .foot-cols{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:64px}
+}
+
+</style>
+</head>
+<body>
+<div class="cs" data-cs>
+<a class="skip" href="#top">Skip to content</a>
+
+<header class="wrap top">
+<a class="brand" href="#top" aria-label="Art by Aun, home"><svg class="star" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g><circle cx="12" cy="12" r="2.4" fill="#F4EFE6"/></svg><span>ART BY AUN</span></a>
+<a class="lbl" href="https://www.instagram.com/art.by.aun/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none">@art.by.aun</a>
+</header>
+
+<main id="top">
+<div class="hero-sec" data-sec="hero"><div class="hero-pin">
+<section class="wrap hero" aria-labelledby="h-t">
+<div class="hero-copy">
+<p class="lbl" style="margin:0;color:#8A5A3B">Coming soon · Decoveau Studio</p>
+<h1 class="h1 rv" id="h-t"><span class="ln"><span>Sculpted</span></span><span class="ln"><span>Relief Artwork</span></span></h1>
+<p class="sub fd">Made to inspire stillness and beauty.</p>
+<div class="orn fd"><b lang="ar" dir="rtl">قريباً</b><span class="lbl">qarīban · soon</span></div>
+<p class="body fd">The full gallery opens soon at decoveauart.com. Until then, follow the work in progress, or start a commission for your own wall.</p>
+<div class="actions fd">
+<a class="dv-btn dv-btn--primary" href="https://www.instagram.com/art.by.aun/" target="_blank" rel="noopener">Follow @art.by.aun<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+<a class="dv-btn dv-btn--secondary" href="https://wa.me/962796777417?text=Hi%20Aun%2C%20I%27d%20like%20to%20start%20a%20commission." target="_blank" rel="noopener">Start a commission</a>
+</div>
+</div>
+<div class="stage">
+<div class="frame">
+<div class="back" aria-hidden="true"></div>
+<div class="img"><img src="assets/mandala-room.jpg" width="1800" height="2252" fetchpriority="high" alt="A round layered wooden mandala relief hung above a dining table"></div>
+</div>
+<div class="ros" aria-hidden="true">
+<div class="pp" data-i="0"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(1);filter:drop-shadow(0 3.0px 5px rgba(30,26,22,.32))"><polygon points="100.0,4.0 109.4,4.5 118.7,5.8 127.9,8.1 136.7,11.3 145.3,15.3 153.3,20.2 160.9,25.8 167.9,32.1 174.2,39.1 179.8,46.7 184.7,54.7 188.7,63.3 191.9,72.1 194.2,81.3 195.5,90.6 196.0,100.0 195.5,109.4 194.2,118.7 191.9,127.9 188.7,136.7 184.7,145.3 179.8,153.3 174.2,160.9 167.9,167.9 160.9,174.2 153.3,179.8 145.3,184.7 136.7,188.7 127.9,191.9 118.7,194.2 109.4,195.5 100.0,196.0 90.6,195.5 81.3,194.2 72.1,191.9 63.3,188.7 54.7,184.7 46.7,179.8 39.1,174.2 32.1,167.9 25.8,160.9 20.2,153.3 15.3,145.3 11.3,136.7 8.1,127.9 5.8,118.7 4.5,109.4 4.0,100.0 4.5,90.6 5.8,81.3 8.1,72.1 11.3,63.3 15.3,54.7 20.2,46.7 25.8,39.1 32.1,32.1 39.1,25.8 46.7,20.2 54.7,15.3 63.3,11.3 72.1,8.1 81.3,5.8 90.6,4.5" fill="#8A5A3B"/></svg></div></div>
+<div class="pp" data-i="1"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.95);filter:drop-shadow(0 3.5px 5px rgba(30,26,22,.32))"><polygon points="100.0,4.0 116.1,19.0 136.7,11.3 145.9,31.4 167.9,32.1 168.6,54.1 188.7,63.3 181.0,83.9 196.0,100.0 181.0,116.1 188.7,136.7 168.6,145.9 167.9,167.9 145.9,168.6 136.7,188.7 116.1,181.0 100.0,196.0 83.9,181.0 63.3,188.7 54.1,168.6 32.1,167.9 31.4,145.9 11.3,136.7 19.0,116.1 4.0,100.0 19.0,83.9 11.3,63.3 31.4,54.1 32.1,32.1 54.1,31.4 63.3,11.3 83.9,19.0" fill="#D9B98A"/></svg></div></div>
+<div class="pp" data-i="2"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.88);filter:drop-shadow(0 4.0px 5px rgba(30,26,22,.32))"><polygon points="100.0,4.0 127.2,34.4 167.9,32.1 165.6,72.8 196.0,100.0 165.6,127.2 167.9,167.9 127.2,165.6 100.0,196.0 72.8,165.6 32.1,167.9 34.4,127.2 4.0,100.0 34.4,72.8 32.1,32.1 72.8,34.4" fill="#1F4B4A"/></svg></div></div>
+<div class="pp" data-i="3"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.8);filter:drop-shadow(0 4.5px 5px rgba(30,26,22,.32))"><polygon points="136.7,11.3 150.2,49.8 188.7,63.3 171.0,100.0 188.7,136.7 150.2,150.2 136.7,188.7 100.0,171.0 63.3,188.7 49.8,150.2 11.3,136.7 29.0,100.0 11.3,63.3 49.8,49.8 63.3,11.3 100.0,29.0" fill="#C08A3E"/></svg></div></div>
+<div class="pp" data-i="4"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.68);filter:drop-shadow(0 5.0px 5px rgba(30,26,22,.32))"><polygon points="118.7,5.8 129.4,29.0 153.3,20.2 154.3,45.7 179.8,46.7 171.0,70.6 194.2,81.3 176.8,100.0 194.2,118.7 171.0,129.4 179.8,153.3 154.3,154.3 153.3,179.8 129.4,171.0 118.7,194.2 100.0,176.8 81.3,194.2 70.6,171.0 46.7,179.8 45.7,154.3 20.2,153.3 29.0,129.4 5.8,118.7 23.2,100.0 5.8,81.3 29.0,70.6 20.2,46.7 45.7,45.7 46.7,20.2 70.6,29.0 81.3,5.8 100.0,23.2" fill="#D9B98A"/></svg></div></div>
+<div class="pp" data-i="5"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.57);filter:drop-shadow(0 5.5px 5px rgba(30,26,22,.32))"><polygon points="100.0,4.0 109.4,4.5 118.7,5.8 127.9,8.1 136.7,11.3 145.3,15.3 153.3,20.2 160.9,25.8 167.9,32.1 174.2,39.1 179.8,46.7 184.7,54.7 188.7,63.3 191.9,72.1 194.2,81.3 195.5,90.6 196.0,100.0 195.5,109.4 194.2,118.7 191.9,127.9 188.7,136.7 184.7,145.3 179.8,153.3 174.2,160.9 167.9,167.9 160.9,174.2 153.3,179.8 145.3,184.7 136.7,188.7 127.9,191.9 118.7,194.2 109.4,195.5 100.0,196.0 90.6,195.5 81.3,194.2 72.1,191.9 63.3,188.7 54.7,184.7 46.7,179.8 39.1,174.2 32.1,167.9 25.8,160.9 20.2,153.3 15.3,145.3 11.3,136.7 8.1,127.9 5.8,118.7 4.5,109.4 4.0,100.0 4.5,90.6 5.8,81.3 8.1,72.1 11.3,63.3 15.3,54.7 20.2,46.7 25.8,39.1 32.1,32.1 39.1,25.8 46.7,20.2 54.7,15.3 63.3,11.3 72.1,8.1 81.3,5.8 90.6,4.5" fill="#8A5A3B"/></svg></div></div>
+<div class="pp" data-i="6"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.49);filter:drop-shadow(0 6.0px 5px rgba(30,26,22,.32))"><polygon points="136.7,11.3 147.5,52.5 188.7,63.3 167.2,100.0 188.7,136.7 147.5,147.5 136.7,188.7 100.0,167.2 63.3,188.7 52.5,147.5 11.3,136.7 32.8,100.0 11.3,63.3 52.5,52.5 63.3,11.3 100.0,32.8" fill="#1F4B4A"/></svg></div></div>
+<div class="pp" data-i="7"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.39);filter:drop-shadow(0 6.5px 5px rgba(30,26,22,.32))"><polygon points="100.0,4.0 114.2,28.4 136.7,11.3 140.5,39.3 167.9,32.1 160.7,59.5 188.7,63.3 171.6,85.8 196.0,100.0 171.6,114.2 188.7,136.7 160.7,140.5 167.9,167.9 140.5,160.7 136.7,188.7 114.2,171.6 100.0,196.0 85.8,171.6 63.3,188.7 59.5,160.7 32.1,167.9 39.3,140.5 11.3,136.7 28.4,114.2 4.0,100.0 28.4,85.8 11.3,63.3 39.3,59.5 32.1,32.1 59.5,39.3 63.3,11.3 85.8,28.4" fill="#D9B98A"/></svg></div></div>
+<div class="pp" data-i="8"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.28);filter:drop-shadow(0 7.0px 5px rgba(30,26,22,.32))"><polygon points="100.0,4.0 122.8,45.0 167.9,32.1 155.0,77.2 196.0,100.0 155.0,122.8 167.9,167.9 122.8,155.0 100.0,196.0 77.2,155.0 32.1,167.9 45.0,122.8 4.0,100.0 45.0,77.2 32.1,32.1 77.2,45.0" fill="#C08A3E"/></svg></div></div>
+<div class="pp" data-i="9"><div class="pi"><svg class="plate" viewBox="0 0 200 200" style="transform:scale(0.13);filter:drop-shadow(0 7.5px 5px rgba(30,26,22,.32))"><polygon points="100.0,4.0 109.4,4.5 118.7,5.8 127.9,8.1 136.7,11.3 145.3,15.3 153.3,20.2 160.9,25.8 167.9,32.1 174.2,39.1 179.8,46.7 184.7,54.7 188.7,63.3 191.9,72.1 194.2,81.3 195.5,90.6 196.0,100.0 195.5,109.4 194.2,118.7 191.9,127.9 188.7,136.7 184.7,145.3 179.8,153.3 174.2,160.9 167.9,167.9 160.9,174.2 153.3,179.8 145.3,184.7 136.7,188.7 127.9,191.9 118.7,194.2 109.4,195.5 100.0,196.0 90.6,195.5 81.3,194.2 72.1,191.9 63.3,188.7 54.7,184.7 46.7,179.8 39.1,174.2 32.1,167.9 25.8,160.9 20.2,153.3 15.3,145.3 11.3,136.7 8.1,127.9 5.8,118.7 4.5,109.4 4.0,100.0 4.5,90.6 5.8,81.3 8.1,72.1 11.3,63.3 15.3,54.7 20.2,46.7 25.8,39.1 32.1,32.1 39.1,25.8 46.7,20.2 54.7,15.3 63.3,11.3 72.1,8.1 81.3,5.8 90.6,4.5" fill="#1E1A16"/></svg></div></div>
+</div>
+</div>
+</section>
+</div></div>
+
+<section class="close" data-sec="depth" aria-labelledby="c-t"><div class="close-pin">
+<img class="d1" src="assets/mandala-room.jpg" alt="" aria-hidden="true">
+<img class="d2" src="assets/mandala-closeup.jpg" loading="lazy" alt="Close-up of the mandala: stacked plywood layers in cream, teal, ochre and walnut">
+<div class="scrim" aria-hidden="true"></div>
+<div class="cap"><div class="wrap">
+<p class="lbl" style="margin:0 0 20px;color:#f4efe69e">Up close</p>
+<h2 id="c-t">Every layer has its own story.</h2>
+</div></div>
+</div></section>
+
+<section class="ch-sec" aria-labelledby="ch-t">
+<div class="wrap">
+<div class="ch-head">
+<div>
+<p class="lbl" style="margin:0;color:#8A5A3B">The collections</p>
+<h2 class="rv" id="ch-t" style="margin-top:16px">Four chapters, one material.</h2>
+</div>
+<p style="margin:0;font-size:16px;line-height:1.7;max-width:38ch;color:#8A5A3B">Opening with the site at decoveauart.com.</p>
+</div>
+<div class="sheets">
+<article class="sheet io t-ochre" style="--i:0"><div class="wood" aria-hidden="true"></div><div class="in">
+<div class="row"><span class="n" lang="ar" aria-hidden="true">١</span><h3 class="t" style="margin:0;flex:1">Heritage</h3><span class="a" lang="ar" dir="rtl">إرث</span></div>
+<div class="ph"><img src="assets/al-noor.jpg" loading="lazy" alt="Al-Noor, a layered relief of a mosque, dome and minarets" style="object-position:50% 28%"></div>
+<span class="nm">Al-Noor</span></div></article>
+<article class="sheet io t-sage" style="--i:1"><div class="wood" aria-hidden="true"></div><div class="in">
+<div class="row"><span class="n" lang="ar" aria-hidden="true">٢</span><h3 class="t" style="margin:0;flex:1">Botanical</h3><span class="a" lang="ar" dir="rtl">نبات</span></div>
+<div class="ph"><img src="assets/zyra.jpg" loading="lazy" alt="Zyra, a tall botanical layered relief above a teal armchair" style="object-position:50% 30%"></div>
+<span class="nm">Zyra</span></div></article>
+<article class="sheet io t-teal" style="--i:2"><div class="wood" aria-hidden="true"></div><div class="in">
+<div class="row"><span class="n" lang="ar" aria-hidden="true">٣</span><h3 class="t" style="margin:0;flex:1">Geometrical</h3><span class="a" lang="ar" dir="rtl">هندسة</span></div>
+<div class="ph"><img src="assets/formless.jpg" loading="lazy" alt="Formless, a geometric layered relief above leather sofas" style="object-position:50% 45%"></div>
+<span class="nm">Formless</span></div></article>
+<article class="sheet io t-walnut" style="--i:3"><div class="wood" aria-hidden="true"></div><div class="in">
+<div class="row"><span class="n" lang="ar" aria-hidden="true">٤</span><h3 class="t" style="margin:0;flex:1">Mandala</h3><span class="a" lang="ar" dir="rtl">ماندالا</span></div>
+<div class="ph"><img src="assets/resonance.jpg" loading="lazy" alt="Resonance, a rectangular mandala relief in a panelled room" style="object-position:50% 45%"></div>
+<span class="nm">Resonance</span></div></article>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<p class="word">Art by Aun</p>
+<p class="tag">Sculpted Relief Artwork</p>
+<div class="foot-cols">
+<div><p class="lbl" style="margin:0">Follow</p><ul><li><a href="https://www.instagram.com/art.by.aun/" target="_blank" rel="noopener">@art.by.aun</a></li></ul></div>
+<div><p class="lbl" style="margin:0">Contact</p><ul><li><a href="https://wa.me/962796777417" target="_blank" rel="noopener">WhatsApp · <span dir="ltr">+962 7 9677 7417</span></a></li><li><a href="mailto:aun.shraideh1@gmail.com">aun.shraideh1@gmail.com</a></li></ul></div>
+<div><p class="lbl" style="margin:0">Studio</p><ul><li>Decoveau Studio</li><li>Designed, assembled and produced in Jordan</li></ul></div>
+</div>
+<div class="foot-bottom"><span>decoveauart.com</span><span>© <span id="yr">2026</span> Decoveau Studio</span></div>
+</div>
+</footer>
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-cs]');
+  var de = document.documentElement;
+  var y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mode = reduce ? 'reduce' : 'motion';
+  root.classList.add('js', mode);
+  if (mode === 'motion' && matchMedia('(hover: hover) and (pointer: fine)').matches) root.classList.add('tilt');
+  // use the small viewport height so mobile browser bars don't make the pins jump
+  var setVh = function () { root.style.setProperty('--vh', innerHeight + 'px'); };
+  setVh();
+  var lastW = innerWidth;
+  addEventListener('resize', function () { if (innerWidth !== lastW || !('ontouchstart' in window)) { lastW = innerWidth; setVh(); } });
+
+  // plate scatter (peel on scroll) and fly-in (on load) offsets
+  [].forEach.call(root.querySelectorAll('.pp'), function (el) {
+    var i = +el.dataset.i, r = Math.PI / 180, st = el.style;
+    var a1 = (i * 137.5 + 20) * r, a2 = (i * 137.5 + 200) * r;
+    st.setProperty('--i', i); st.setProperty('--o', 9 - i);
+    st.setProperty('--px', (Math.cos(a1) * 38).toFixed(1) + 'cqw');
+    st.setProperty('--py', (Math.sin(a1) * 38).toFixed(1) + 'cqw');
+    st.setProperty('--pr', (i % 2 ? 1 : -1) * (8 + 1.5 * i) + 'deg');
+    st.setProperty('--fx', (Math.cos(a2) * 70).toFixed(1) + 'cqw');
+    st.setProperty('--fy', (Math.sin(a2) * 70).toFixed(1) + 'cqw');
+    st.setProperty('--fr', (i % 2 ? -1 : 1) * (18 + 3 * i) + 'deg');
+  });
+
+  // reveals
+  var items = root.querySelectorAll('.rv,.fd,.io');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    [].forEach.call(items, function (el) { io.observe(el); });
+  } else {
+    [].forEach.call(items, function (el) { el.classList.add('in'); });
+  }
+  if (mode !== 'motion') return;
+
+  // fly-in once the hero photo is ready
+  var heroImg = root.querySelector('.frame img');
+  var go = function () { setTimeout(function () { root.classList.add('loaded'); }, 120); };
+  if (heroImg.complete) go(); else { heroImg.addEventListener('load', go); heroImg.addEventListener('error', go); }
+
+  // soft wheel inertia (mouse wheels only; trackpads and touch keep native scrolling)
+  var target = scrollY, cur = scrollY, last = scrollY, gliding = false;
+  var maxY = function () { return de.scrollHeight - innerHeight; };
+  var startGlide = function (to) {
+    if (!gliding) target = cur = scrollY;
+    gliding = true;
+    target = Math.max(0, Math.min(maxY(), to(target)));
+  };
+  addEventListener('wheel', function (e) {
+    if (e.ctrlKey || e.deltaX) return;
+    var line = e.deltaMode === 1;
+    if (!line && Math.abs(e.deltaY) < 40 && !gliding) return; // looks like a trackpad
+    e.preventDefault();
+    startGlide(function (t) { return t + e.deltaY * (line ? 32 : 1); });
+  }, { passive: false });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var t = document.querySelector(a.getAttribute('href'));
+    if (!t) return;
+    e.preventDefault();
+    startGlide(function () { return t.getBoundingClientRect().top + scrollY; });
+  });
+
+  // hover tilt
+  var frame = root.querySelector('.frame');
+  if (root.classList.contains('tilt')) {
+    frame.addEventListener('pointermove', function (e) {
+      var r = frame.getBoundingClientRect();
+      frame.style.setProperty('--tx', Math.max(-1, Math.min(1, (e.clientX - r.left) / r.width * 2 - 1)).toFixed(3));
+      frame.style.setProperty('--ty', Math.max(-1, Math.min(1, (e.clientY - r.top) / r.height * 2 - 1)).toFixed(3));
+    });
+    frame.addEventListener('pointerleave', function () { frame.style.setProperty('--tx', 0); frame.style.setProperty('--ty', 0); });
+  }
+
+  // scroll-driven progress for the pinned sections
+  var secs = [].map.call(root.querySelectorAll('[data-sec]'), function (el) {
+    return { el: el, v: el.dataset.sec === 'hero' ? '--hp' : '--dp', s: 0 };
+  });
+  (function tick() {
+    if (gliding) {
+      if (Math.abs(scrollY - last) > 3 && Math.abs(scrollY - Math.round(cur)) > 3) gliding = false; // user took over
+      else {
+        cur += (target - cur) * 0.085;
+        if (Math.abs(target - cur) < 0.5) { cur = target; gliding = false; }
+        scrollTo(0, cur);
+      }
+    }
+    last = scrollY;
+    var vh = innerHeight;
+    secs.forEach(function (o) {
+      var r = o.el.getBoundingClientRect();
+      var p = Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - vh)));
+      o.s += (p - o.s) * 0.2;
+      if (Math.abs(p - o.s) < 0.0005) o.s = p;
+      root.style.setProperty(o.v, o.s.toFixed(4));
+    });
+    requestAnimationFrame(tick);
+  })();
+})();
+</script>
+</body>
+</html>
